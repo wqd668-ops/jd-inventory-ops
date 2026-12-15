@@ -1,4 +1,7 @@
-version: 1.1.0
-zip_url: .../releases/download/price-desk-v1.1.0/price-desk-portable.zip
-sha256: FFF58F4A71F25380F5B11B21A4DE90996925D572EE1F0A8F2408C5C6C6E0EE83
-pub_date: 2026-12-15
+{
+  "version": "1.1.0",
+  "zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/download/price-desk-v1.1.0/price-desk-portable.zip",
+  "notes": "天之红比价工具 v1.1.0：新增在线更新提醒（只提示，不自动下载/覆盖）；启动器区分新旧版、旧版占用先询问再安全切换；商品筛选口径修正（已加购/缺价/促销过头/毛利分开，缺价排序与筛选同源）；首页今日工作台、导出范围明确、我的页分栏、测试当前配置、删除入回收站可恢复、变价记录可筛选。详见 README。",
+  "sha256": "FFF58F4A71F25380F5B11B21A4DE90996925D572EE1F0A8F2408C5C6C6E0EE83",
+  "pub_date": "2026-12-15"
+}
