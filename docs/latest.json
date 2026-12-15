@@ -1,7 +1,7 @@
 {
-  "version": "15.7",
+  "version": "15.8",
   "zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/latest/download/plan-workbench-portable.zip",
-  "notes": "计划工作台 v15.7：修复需求池 54 项，更新汇总见 CHANGELOG。",
-  "sha256": "0095A7A090092472EA4F1F427188DC8AB6A70EF85B4C89FB092918B048FEA49A",
+  "notes": "计划工作台 v15.8：新增「发现新版本」更新提醒（启动自动检查、顶栏高亮与顶部横幅，只提示不自动下载/覆盖）；版本来源统一为后端单一来源。详见 CHANGELOG。",
+  "sha256": "23F2CE05932EF7D4CD2762202E22B3E9DC73D34B79DC06BCA7F124B5797F787A",
   "pub_date": "2026-12-15"
 }
