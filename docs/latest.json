@@ -1,7 +1,7 @@
 {
-  "版本": "15.7","version": "15.7",
-  "zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/latest/download/plan-workbench-portable.zip","zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/latest/download/plan-workbench-portable.zip",
-  "notes": "计划工作台 v15.7：修复需求池 54 项，更新汇总见 CHANGELOG。""notes": "计划工作台 v15.7：修复需求池 54 项，更新汇总见 CHANGELOG。",
-  "sha256": "0095A7A090092472EA4F1F427188DC8AB6A70EF85B4C89FB092918B048FEA49A","sha256": "0095A7A090092472EA4F1F427188DC8AB6A70EF85B4C89FB092918B048FEA49A",
-  "pub_date": "2026-12-15""pub_date": "2026-12-15"
+  "version": "15.7",
+  "zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/latest/download/plan-workbench-portable.zip",
+  "notes": "计划工作台 v15.7：修复需求池 54 项，更新汇总见 CHANGELOG。",
+  "sha256": "0095A7A090092472EA4F1F427188DC8AB6A70EF85B4C89FB092918B048FEA49A",
+  "pub_date": "2026-12-15"
 }
