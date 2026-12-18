@@ -1,7 +1,7 @@
 {
-  "version": "15.8",
+  "version": "15.11",
   "zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/latest/download/plan-workbench-portable.zip",
-  "notes": "计划工作台 v15.8：新增「发现新版本」更新提醒（启动自动检查、顶栏高亮与顶部横幅，只提示不自动下载/覆盖）；版本来源统一为后端单一来源。详见 CHANGELOG。",
-  "sha256": "23F2CE05932EF7D4CD2762202E22B3E9DC73D34B79DC06BCA7F124B5797F787A",
-  "pub_date": "2026-12-15"
+  "notes": "计划工作台 v15.11：需求池 R-140～R-149 全部 10 条——新增断货预警页（断货预测、逾期在途预警与人工确认、补货建议变化追溯），仓库不足可按现货率/销量优先分配（默认比例不变），启动默认浏览器无可见窗口自动回退真实浏览器并留日志；后端按业务拆出规则/分析/追溯/计算模块、统一计算入口、bootstrap 复用模型缓存，附可重复性能基准与 SQLite 暂不迁移评估。详见 CHANGELOG。",
+  "sha256": "C5AE367833F723BE85796BACB08E166758738EA089A94CAD7B31BC98AA627DAB",
+  "pub_date": "2026-12-19"
 }
