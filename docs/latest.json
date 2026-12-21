@@ -1,7 +1,7 @@
 {
-  "version": "15.11",
-  "zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/download/V15.11/plan-workbench-portable.zip",
-  "notes": "……",
-  "sha256": "5787b82332bd8cfde7612f68ae5bdca77cc3f02e268965eaaedcf557f7451bf3",
-  "pub_date": "2026-12-19"
+  "version": "15.19",
+  "zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/latest/download/plan-workbench-portable.zip",
+  "notes": "计划工作台 v15.19（r46）浏览器启动修复版：仅修复 R-204。默认打开未确认到浏览器可见窗口时，回退改用 Windows ShellExecute（os.startfile）拉起真实浏览器；回退必须确认到属于本次启动进程或候选 exe 的可见窗口（按 PID 解析 exe 归属，忽略无关应用标题变化）才报成功，不再仅凭 Popen PID 虚报成功；进程提前退出立即失败并继续下一候选，全部失败如实提示复制 URL。业务口径、数据与其他模块未改。开发完成、待独立验收；未发布、未登记验收通过。",
+  "sha256": "F6FD9A5AAAF3B48AD6751B2BC41F8BE12138246FCFB14ED26F79EF9572BF188A",
+  "pub_date": "2026-12-21"
 }
