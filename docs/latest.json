@@ -1,7 +1,7 @@
-﻿{
-    "version":  "15.21",
-    "zip_url":  "https://github.com/wqd668-ops/jd-inventory-ops/releases/latest/download/plan-workbench-portable.zip",
-    "notes":  "计划工作台 v15.21（r48）启动修复版：R-210 旧版占8765时比较版本并自动停旧监听进程、新版接管，无需删除旧版目录；R-211 LocalAppData被拒绝创建/写入时自动回退到可写稳定Roaming/用户目录，复用已有数据并继续安全迁移，迁移失败显示具体阶段。按用户要求未跑全套测试，开发自测待独立验收；未发布、未登记验收通过。",
-    "sha256":  "77633F01855427750DCFAB055DE5D6612FE0CA38C909A8933FACC3C8FC15529A",
-    "pub_date":  "2026-12-25"
+{
+  "version": "15.28",
+  "zip_url": "https://github.com/wqd668-ops/jd-inventory-ops/releases/latest/download/plan-workbench-portable.zip",
+  "notes": "🎉 计划工作台 v15.28 更新公告\n\n一、新增周转天数个性化设置\n- 支持按仓库、商品、指定商品所在仓库分别设置周转天数。\n- 支持自定义三种规则的生效优先级。\n- 支持预览周转天数设置结果。\n\n二、商品管理功能升级\n- 商品列表新增「周转天数」列。\n- 支持单独设置、批量修改周转天数。\n- 支持通过 Excel 导入、导出商品及品仓周转天数。\n\n三、补货建议展示优化\n- 补货建议、12+B 矩阵新增实际生效的周转天数及规则来源展示。\n- 支持导出对应的周转天数及规则信息。\n\n四、待回告功能优化\n- 无法计算建议确认量时，显示具体原因。\n- 已设置不补货的品仓，自动填写时将跳过并提示。\n- 新增人工特批功能，支持特殊情况下手动确认。\n- 已回告订单自动锁定，防止误修改、误删除。",
+  "sha256": "3b893d2c8b8c1ca4e5c877d1976f1c3a17652957d5752ffa82533272d33ebc3e",
+  "pub_date": "2026-12-30"
 }
